@@ -30,7 +30,7 @@ Pin code
 
 > X-Kdecole-CP-Time
 
-Valid time in pin code
+Time until the pin code expires
 
 ## Auth
 
