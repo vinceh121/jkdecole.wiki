@@ -63,3 +63,9 @@ mark discussion as read
 > GET /messagerie/info
 
 Various info
+
+> PUT /messagerie/communication/nouvelleParticipation/:id
+
+id: discussion id
+Answer a message
+
