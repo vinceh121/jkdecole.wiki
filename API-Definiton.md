@@ -68,4 +68,58 @@ Various info
 
 id: discussion id
 Answer a message
+TODO
 
+> PUT /messagerie/communication/signaler/:id
+
+id: discussion id
+Report a message
+
+> DELETE /messagerie/communication/supprimer/:id
+
+id: discussion id
+Delete a message
+
+## Student administration
+
+> PUT /gestionAppels/idetablissement/:etab/valider
+
+id: establishment id
+TODO
+
+> GET /gestionAppels/idetablissement/:etab
+
+id: establishment id
+TODO
+
+> GET /consulterAbsences/ideleve/:id
+
+id: student id
+Missed classes
+
+> GET /consulterAbsences/idetablissement/:id
+
+id: establishment id
+Missed classes
+
+## Grades
+
+> GET /consulterNotes/ideleve/:id
+
+id: student id
+Grades
+
+> GET /consulterNotes/idetablissement/:id
+
+id: establishment id
+Grades
+
+> GET /consulterReleves/ideleve/:id
+
+id: student id
+Report cards
+
+> GET /consulterReleves/idetablissement/:id
+
+id: establishment id
+Report cards
